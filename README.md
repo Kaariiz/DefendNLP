@@ -616,28 +616,3 @@ Potential research directions include:
 > **SentinelNLP is an NLP-powered web defacement detection and monitoring system that automatically analyzes webpage content, predicts potential defacement, and assists website administrators in monitoring website integrity through an intelligent Streamlit-based interface.**
 
 ---
-
-# Citation
-
-If you use SentinelNLP in your research or project, please cite this repository.
-
-```bibtex
-@software{SentinelNLP2026,
-  title={SentinelNLP: An NLP-powered Web Defacement Detection & Monitoring System},
-  author={Your Name},
-  year={2026},
-  url={https://github.com/yourusername/SentinelNLP}
-}
-```
-
----
-
-# License
-
-MIT License
-
-Copyright © 2026
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files, to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software.
-
-See the LICENSE file for more information.
